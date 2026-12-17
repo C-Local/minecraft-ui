@@ -1,0 +1,145 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style-type: none;
+  transition: 0.15s ease;
+}
+
+:root {
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background-image: url(./assets/stone_blocks_background_1448x1086_px.png);
+  object-fit: cover;
+}
+
+header {
+  top: 0;
+  position: sticky;
+  padding: 4vh 1vw;
+  padding: 4dvh 1dvw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 20vh;
+  height: 20dvh;
+  max-width: 100%;
+  border-bottom: 1px solid black;
+  background-image: url(./assets/dirt_and_grass_blocks_background_1280x720_px.png);
+  object-fit: cover;
+  z-index: 10000;
+}
+
+.main_nav {
+  padding: 0 8vw;
+  padding: 0 8dvw;
+  width: 50vw;
+  width: 50dvw;
+}
+
+.logo {
+  max-height: 20vh;
+  max-height: 20dvh;
+  max-width: 24vw;
+  max-width: 24dvw;
+  margin: 0 2vw;
+  margin: 0 2dvw;
+}
+
+.main_nav__list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10%;
+}
+
+.main_nav__list_item {
+  & a {
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: bold;
+    color: oklch(50.712% 0.23734 28.889);
+    text-shadow: 1px 1px 0 oklch(40.658% 0.08626 25.707);
+    padding: 14px;
+    background-image: url(./assets/stone_blocks_background_800x600_px.png);
+    object-fit: cover;
+
+    &:hover {
+      color: oklch(58.712% 0.23734 28.889);
+    }
+
+    &:active {
+      color: oklch(68.712% 0.23734 28.889);
+    }
+  }
+}
+
+.mode_button {
+  height: 40px;
+  width: 40px;
+  border: 1px solid black;
+
+  & img {
+    position: relative;
+    top: 0;
+
+    &:hover {
+      opacity: 0.9;
+      cursor: pointer;
+    }
+
+    &:active {
+      opacity: 0.75;
+    }
+  }
+
+  &:active {
+    transform: scale(1.1);
+  }
+}
+
+.mode_button--selection {
+  display: inline;
+  height: 100%;
+  width: 100%;
+  background-color: rgb(247, 247, 247);
+}
+
+footer {
+  margin: 12vh 0;
+  margin: 12dvh 0;
+  max-width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (max-height: 300px) {
+  .main_nav__list_item {
+    & a {
+      font-size: 18px;
+      padding: 11px;
+    }
+  }
+
+  .mode_button {
+    height: 34px;
+    width: 34px;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  header {
+    justify-content: space-around;
+  }
+
+  .logo {
+    margin: 0;
+  }
+}

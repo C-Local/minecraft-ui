@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minecraft Blurb Host - Home</title>
+    <link rel="stylesheet" href="./home.css">
+  </head>
+  <body>
+    <img src="./assets/stone_blocks_background_1448x1086_px.png" hidden />
+    <img src="./assets/dirt_and_grass_blocks_background_1280x720_px.png" hidden />
+    <header>
+    <img
+        src="/assets/Minecraft_logo.svg"
+        fetchpriority="high"
+        width="1295.5"
+        height="221.8"
+        alt=""
+        class="logo"
+      />
+    <nav aria-label="Main" class="main_nav">
+      <ul class="main_nav__list">
+        <li class="main_nav__list_item">
+          <a href="/index.html" aria-current="page">Home</a>
+        </li>
+        <li class="main_nav__list_item">
+          <a href="/about.html">About</a>
+        </li>
+         <li aria-hidden="true" class="main_nav__list_item">
+          <button class="mode_button">
+            <div class="mode_button--selection"></div>
+            <img
+              src="/assets/creeper_icon_80x80_px.webp"
+              width="100%"
+              height="100%"
+              fetchpriority="high"
+            />
+        </li>
+        <li hidden class="main_nav__list_item hidden-button">
+          <button class="mode_button">
+            <div class="mode_button--selection"></div>
+            <img
+              src="/assets/enderman_icon_236x236_px.webp"
+              width="100%"
+              height="100%"
+              fetchpriority="high"
+            />
+          </button>
+        </li>
+      </ul>
+    </nav>
+    </header>
+    <main>
+        <article aria-labelledby="heading" class="main_content">
+        <h1 class="heading">Featured Articles</h1>
+
+        <ul class="articles_list">
+            <li class="articles_list__item">
+                <article aria-labelledby="article-1-title" aria-describedby="article-1-description" class="article_preview">
+                    <img src="" alt="">
+                    <h2 id="article-1-title">Moolip</h2>
+                    <p id="article-1-description">The moolip was a pink daisy-covered&hellip;</p>
+                    <a href="/articles/Moolip/index.html" aria-label="Read more about the moolip.">Read more &rarr;</a>
+                </article>
+            </li>
+            <li class="articles_list__item">
+                <article aria-labelledby="article-2-title" aria-describedby="article-2-description" class="article_preview">
+                    <img src="" alt="">
+                    <h2 id="article-2-title">Cow</h2>
+                    <p id="article-2-description">A cow was a passive mob.</p>
+                    <a href="/articles/Cow/index.html" aria-label="Read more about the cow.">Read more &rarr;</a>
+                </article>
+            </li>
+            <li class="articles_list__item">
+                <article aria-labelledby="article-3-title" aria-describedby="article-3-description" class="article_preview">
+                    <img src="" alt="">
+                    <h2 id="article-3-title">Mooshroom</h2>
+                    <p id="article-3-description">A mooshroom is a mushroom-covered&hellip;</p>
+                    <a href="/articles/Mooshroom/index.html" aria-label="Read more about the mooshroom.">Read more &rarr;</a>
+                </article>
+            </li>
+            <li class="articles_list__item">
+                <article aria-labelledby="article-4-title" aria-describedby="article-4-description" class="article_preview">
+                    <img src="" alt="">
+                    <h2 id="article-4-title">Creeper</h2>
+                    <p id="article-4-description">A creeper is a common hostile&hellip;</p>
+                    <a href="/articles/Creeper/index.html" aria-label="Read more about the mooshroom.">Read more &rarr;</a>
+                </article>
+            </li>
+        </ul>
+        </article>
+    </main>
+    <footer>
+        <small class="copyright_statement">&copy; Christian Lanier - all rights reserved.</small>
+    </footer>
+  </body>
+</html>

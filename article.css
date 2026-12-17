@@ -1,0 +1,13 @@
+@import url(./global.css);
+
+main {
+  margin-top: 4vh;
+  margin-top: 4dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.return_button {
+}

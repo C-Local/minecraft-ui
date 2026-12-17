@@ -1,0 +1,145 @@
+@import url(./global.css);
+
+main {
+  display: flex;
+  justify-content: space-around;
+  align-items: start;
+}
+
+aside {
+  top: 23vh;
+  top: 23dvh;
+  position: sticky;
+  padding: 1vh 1vw;
+  padding: 1dvh 1dvw;
+  margin: 0 2vw 0 2vw;
+  margin: 0 2dvw 0 2dvw;
+  background-image: url(./assets/spruce_blocks_background_1672x941_px.png);
+  object-fit: cover;
+
+  & ol {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 2vh 2vw;
+    padding: 2dvh 2dvw;
+    background-image: url(./assets/wool_blocks_background_1672x941_px.png);
+    object-fit: cover;
+  }
+
+  & a {
+    color: oklch(77.626% 0.14934 226.625);
+    text-decoration: none;
+
+    &:hover {
+      color: oklch(60.626% 0.14934 226.625);
+    }
+
+    &:active {
+      color: oklch(40.626% 0.14934 226.625);
+    }
+
+    & span.aside_link__part_one {
+      margin-right: 0.5ch;
+    }
+  }
+}
+
+.main_content {
+  margin: 0 4px;
+  margin: 0 4dvw;
+  justify-self: center;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.heading {
+  padding: 2vh 2vw;
+  padding: 2dvh 2dvw;
+  object-fit: cover;
+  background-color: #807f81;
+  margin: 4vh 0;
+  margin: 4dvh 0;
+}
+
+section {
+  padding: 2vh 2vw;
+  padding: 2dvh 2dvw;
+  background-image: url(./assets/spruce_blocks_background_1672x941_px.png);
+  object-fit: cover;
+
+  & p {
+    padding: 2vh 2vw;
+    padding: 2dvh 2dvw;
+    background-image: url(./assets/wool_blocks_background_1672x941_px.png);
+    object-fit: cover;
+    text-shadow:
+      2px 2px 0 #e9e8e8,
+      -2px -2px 0 #e9e8e8,
+      2px -2px 0 #e9e8e8,
+      -2px 2px 0 #e9e8e8;
+  }
+}
+
+.section_anchor {
+  transform: translateY(-20vh);
+  transform: translateY(-20dvh);
+}
+
+.section_title {
+  padding-top: 3vh;
+  padding-top: 3dvh;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+@media screen and (max-height: 530px) {
+  aside ol {
+    flex-direction: row;
+    height: 120px;
+    width: 80px;
+    padding: 8px 10px;
+
+    & a {
+      &.grid_link__end {
+        margin: 0 2px;
+      }
+
+      & span.aside_link__part_two {
+        display: none;
+      }
+
+      & span.aside_link__part_one {
+        margin: 0;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 600px) {
+  aside ol {
+    flex-direction: row;
+    height: 120px;
+    width: 80px;
+    padding: 8px 10px;
+
+    & a {
+      &.grid_link__end {
+        margin: 0 2px;
+      }
+
+      & span.aside_link__part_two {
+        display: none;
+      }
+
+      & span.aside_link__part_one {
+        margin: 0;
+      }
+    }
+  }
+}
