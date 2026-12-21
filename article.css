@@ -1,13 +1,83 @@
 @import url(./global.css);
 
 main {
-  margin-top: 4vh;
-  margin-top: 4dvh;
+  margin-top: 6vh;
+  margin-top: 6dvh;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
 }
 
 .return_button {
+  width: 165px;
+  padding: 1vh 1vw;
+  padding: 1dvh 1dvw;
+  text-decoration: none;
+  font-weight: bold;
+  color: oklch(50.712% 0.23734 28.889);
+  text-shadow: 1px 1px 0 oklch(40.658% 0.08626 25.707);
+  background-color: #807f81;
+
+  &:hover {
+    color: oklch(58.712% 0.23734 28.889);
+  }
+
+  &:active {
+    color: oklch(68.712% 0.23734 28.889);
+  }
+}
+
+.article_hero {
+  margin: 0 auto;
+  height: 40vh;
+  height: 40dvh;
+  width: auto;
+}
+
+#heading,
+.article_description {
+  padding: 2vh 2vw;
+  padding: 2dvh 2dvw;
+  background-color: #807f81;
+  justify-self: center;
+}
+
+#heading {
+  margin: 1vh 0 0 0;
+  margin: 1dvh 0 0 0;
+}
+
+.article_description {
+  margin: 0 0 1vh 0;
+  margin: 0 0 1dvh 0;
+}
+
+.article_sections {
+  margin: 3vh 6vw;
+  margin: 3dvh 6dvw;
+  display: flex;
+  flex-direction: column;
+}
+
+section {
+  padding: 2vh 2vw;
+  padding: 2dvh 2dvw;
+  background-image: url(./assets/spruce_blocks_background_1672x941_px.png);
+  object-fit: cover;
+
+  & .section_content {
+    height: 100%;
+    padding: 3vh 2vw;
+    padding: 3dvh 2dvw;
+    background-image: url(./assets/wool_blocks_background_1672x941_px.png);
+    object-fit: cover;
+    text-shadow:
+      2px 2px 0 #e9e8e8,
+      -2px -2px 0 #e9e8e8,
+      2px -2px 0 #e9e8e8,
+      -2px 2px 0 #e9e8e8;
+    & p {
+      margin-top: 2vh;
+      margin-top: 2dvh;
+    }
+  }
 }
