@@ -14,7 +14,7 @@ An implementation of accessible HTML and responsive CSS.
 
 ## Links
 
-[Demo](https://minecraft-ui-one.vercel.app/) [GitHub](https://www.github.com/C-Local) · [LinkedIn](https://www.linkedin.com/in/christian-lanier/) · [Red Bull](https://www.redbull.com/us-en/history-of-minecraft)
+[Demo](https://minecraft-ui-one.vercel.app/) · [GitHub](https://www.github.com/C-Local) · [LinkedIn](https://www.linkedin.com/in/christian-lanier/) · [Red Bull](https://www.redbull.com/us-en/history-of-minecraft)
 
 ---
 
