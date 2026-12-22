@@ -15,7 +15,7 @@ aside {
   margin: 0 2vw 0 2vw;
   margin: 0 2dvw 0 2dvw;
   background-image: url(./assets/spruce_blocks_background_1672x941_px.png);
-  object-fit: cover;
+  background-size: cover;
 
   & ol {
     display: flex;
@@ -26,12 +26,17 @@ aside {
     padding: 2vh 2vw;
     padding: 2dvh 2dvw;
     background-image: url(./assets/wool_blocks_background_1672x941_px.png);
-    object-fit: cover;
+    background-size: cover;
   }
 
   & a {
     color: oklch(77.626% 0.14934 226.625);
     text-decoration: none;
+    text-shadow:
+      2px 2px 0 #e9e8e8,
+      -2px -2px 0 #e9e8e8,
+      2px -2px 0 #e9e8e8,
+      -2px 2px 0 #e9e8e8;
 
     &:hover {
       color: oklch(60.626% 0.14934 226.625);
@@ -71,13 +76,13 @@ section {
   padding: 2vh 2vw;
   padding: 2dvh 2dvw;
   background-image: url(./assets/spruce_blocks_background_1672x941_px.png);
-  object-fit: cover;
+  background-size: cover;
 
   & p {
-    padding: 2vh 2vw;
-    padding: 2dvh 2dvw;
+    padding: calc(6px + 2vh) calc(6px + 2vw);
+    padding: calc(6px + 2dvh) calc(6px + 2dvh);
     background-image: url(./assets/wool_blocks_background_1672x941_px.png);
-    object-fit: cover;
+    background-size: cover;
     text-shadow:
       2px 2px 0 #e9e8e8,
       -2px -2px 0 #e9e8e8,
@@ -98,37 +103,37 @@ section {
   font-weight: bold;
 }
 
-@media screen and (max-height: 530px) {
+/* Mobile-size media queries for aside navigation */
+
+@media screen and (max-height: 400px), screen and (max-width: 600px) {
   aside ol {
     flex-direction: row;
-    height: 120px;
-    width: 80px;
-    padding: 8px 10px;
-
-    & a {
-      &.grid_link__end {
-        margin: 0 2px;
-      }
-
-      & span.aside_link__part_two {
-        display: none;
-      }
-
-      & span.aside_link__part_one {
-        margin: 0;
-      }
-    }
+    height: 170px;
   }
 }
 
-@media screen and (max-width: 600px) {
+/* Tablet-size media queries for aside navigation */
+
+@media screen and (min-height: 400px) and (max-height: 560px),
+  screen and (min-width: 600px) and (max-width: 900px) {
   aside ol {
-    flex-direction: row;
-    height: 120px;
+    flex-direction: column;
+    align-items: center;
+    height: 240px;
+    gap: 8%;
+  }
+}
+
+/* Mobile-size and tablet-size shared styling media queries for aside navigation */
+
+@media screen and (max-width: 900px), screen and (max-height: 560px) {
+  aside ol {
     width: 80px;
     padding: 8px 10px;
 
     & a {
+      font-size: 18px;
+
       &.grid_link__end {
         margin: 0 2px;
       }

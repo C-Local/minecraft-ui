@@ -4,14 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Minecraft UI - About</title>
-    <link rel="stylesheet" href="./about.css">
-    <link rel="icon" href="./assets/creeper_icon_80x80_px.webp">
+    <link rel="stylesheet" href="./about.css" />
+    <link rel="icon" href="./assets/creeper_icon_80x80_px.webp" />
   </head>
   <body>
     <img src="./assets/stone_blocks_background_1448x1086_px.png" hidden />
-    <img src="./assets/dirt_and_grass_blocks_background_1280x720_px.png" hidden />
-    <header>
     <img
+      src="./assets/dirt_and_grass_blocks_background_1280x720_px.png"
+      hidden
+    />
+    <header>
+      <img
         src="/assets/Minecraft_logo.svg"
         fetchpriority="high"
         width="1295.5"
@@ -19,133 +22,276 @@
         alt=""
         class="logo"
       />
-    <nav aria-label="Main" class="main_nav">
-      <ul class="main_nav__list">
-        <li class="main_nav__list_item">
-          <a href="/index.html">Home</a>
-        </li>
-        <li class="main_nav__list_item">
-          <a href="/about.html" aria-current="page">About</a>
-        </li>
-         <li aria-hidden="true" class="main_nav__list_item">
-          <button class="mode_button">
-            <div class="mode_button--selection"></div>
-            <img
-              src="/assets/creeper_icon_80x80_px.webp"
-              width="100%"
-              height="100%"
-              fetchpriority="high"
-            />
-        </li>
-        <li hidden class="main_nav__list_item">
-          <button class="mode_button">
-            <div class="mode_button--selection"></div>
-            <img
-              src="/assets/enderman_icon_236x236_px.webp"
-              width="100%"
-              height="100%"
-              fetchpriority="high"
-            />
-          </button>
-        </li>
-      </ul>
-    </nav>
+      <nav aria-label="Main" class="main_nav">
+        <ul class="main_nav__list">
+          <li class="main_nav__list_item">
+            <a href="/index.html">Home</a>
+          </li>
+          <li class="main_nav__list_item">
+            <a href="/about.html" aria-current="page">About</a>
+          </li>
+          <li aria-hidden="true" class="main_nav__list_item">
+            <button class="mode_button">
+              <div class="mode_button--selection"></div>
+              <img
+                src="/assets/creeper_icon_80x80_px.webp"
+                width="100%"
+                height="100%"
+                fetchpriority="high"
+              />
+            </button>
+          </li>
+          <li hidden class="main_nav__list_item">
+            <button class="mode_button">
+              <div class="mode_button--selection"></div>
+              <img
+                src="/assets/enderman_icon_236x236_px.webp"
+                width="100%"
+                height="100%"
+                fetchpriority="high"
+              />
+            </button>
+          </li>
+        </ul>
+      </nav>
     </header>
     <main>
-        <aside>
-            <nav>
-                <ol>
-                    <li><a href="#introduction" class="grid_link__end">Intro</a></li>
-                    <li><a href="#1-beginnings"><span aria-label="1. First blocks" class="aside_link__part_one">1.</span><span aria-hidden="true" class="aside_link__part_two">First blocks</span></a></li>
-                    <li><a href="#2-world"><span aria-label="2. The vision sweeps our overworld" class="aside_link__part_one">2.</span><span aria-hidden="true" class="aside_link__part_two">The vision sweeps our overworld</span></a></li>
-                    <li><a href="#3-beyond"><span aria-label="3. Game modes and spinoffs" class="aside_link__part_one">3.</span><span aria-hidden="true" class="aside_link__part_two">Game modes and spinoffs</span></a></li>
-                    <li><a href="#4-running"><span aria-label=" 4. The minecart that keeps on running" class="aside_link__part_one">4.</span><span aria-hidden="true" class="aside_link__part_two">The minecart that keeps on running</span></a></li>
-                    <li><a href="#outroduction" class="grid_link__end">Outro</a></li>
-                </ol>
-            </nav>
-        </aside>
-        <article aria-labelledby="heading" class="main_content">
-          <h1  class="heading">About the Game</h1>
+      <aside>
+        <nav>
+          <ol>
+            <li><a href="#introduction" class="grid_link__end">Intro</a></li>
+            <li>
+              <a href="#1-beginnings"
+                ><span aria-label="1. First blocks" class="aside_link__part_one"
+                  >1.</span
+                ><span aria-hidden="true" class="aside_link__part_two"
+                  >First blocks</span
+                ></a
+              >
+            </li>
+            <li>
+              <a href="#2-world"
+                ><span
+                  aria-label="2. The vision sweeps our overworld"
+                  class="aside_link__part_one"
+                  >2.</span
+                ><span aria-hidden="true" class="aside_link__part_two"
+                  >The vision sweeps our overworld</span
+                ></a
+              >
+            </li>
+            <li>
+              <a href="#3-beyond"
+                ><span
+                  aria-label="3. Game modes and spinoffs"
+                  class="aside_link__part_one"
+                  >3.</span
+                ><span aria-hidden="true" class="aside_link__part_two"
+                  >Game modes and spinoffs</span
+                ></a
+              >
+            </li>
+            <li>
+              <a href="#4-running"
+                ><span
+                  aria-label=" 4. The minecart that keeps on running"
+                  class="aside_link__part_one"
+                  >4.</span
+                ><span aria-hidden="true" class="aside_link__part_two"
+                  >The minecart that keeps on running</span
+                ></a
+              >
+            </li>
+            <li><a href="#outroduction" class="grid_link__end">Outro</a></li>
+          </ol>
+        </nav>
+      </aside>
+      <article aria-labelledby="heading" class="main_content">
+        <h1 class="heading">About the Game</h1>
 
-          <div id="introduction" class="section_anchor"></div>
-          <section>
+        <div id="introduction" class="section_anchor"></div>
+        <section>
           <p>
-          Minecraft is one of the biggest games in the world, if not the biggest. How could a small indie game with no funding and only one developer become the phenomenon it is today? Let's take a trip down memory lane together and find out.
-          If you're an avid Minecraft player, or know your way around the game, you can skip this part. Before we look through the history books, let's summarise how this epic game is played out. Minecraft is arguably the most influential of sandbox games. The player is dropped into a large randomised open world (actually infinite) with biomes such as mountains, forests, caves, plains and oceans – with no specific goal or objective. Progression can only be reached through an Achievements system. The world consists of cubes, or blocks, which you can destroy, remove, build, or replace. It also has a night/day cycle. Depending on the set difficulty level, players need to eat and defend themselves from hostile mobs during the night.
-
-          Through various Game Modes chosen at the start of each new game, players will experience a different adventure. If you just want to focus on building amazing things, you should choose Creative Mode. If you want a real adventure, boom, Adventure Mode is for you. If you want "the real deal" where you're struggling for survival, Survival Mode is the perfect fit. These various modes make the game even more replayable.
+            Minecraft is one of the biggest games in the world, if not the
+            biggest. How could a small indie game with no funding and only one
+            developer become the phenomenon it is today? Let's take a trip down
+            memory lane together and find out. If you're an avid Minecraft
+            player, or know your way around the game, you can skip this part.
+            Before we look through the history books, let's summarise how this
+            epic game is played out. Minecraft is arguably the most influential
+            of sandbox games. The player is dropped into a large randomised open
+            world (actually infinite) with biomes such as mountains, forests,
+            caves, plains and oceans – with no specific goal or objective.
+            Progression can only be reached through an Achievements system. The
+            world consists of cubes, or blocks, which you can destroy, remove,
+            build, or replace. It also has a night/day cycle. Depending on the
+            set difficulty level, players need to eat and defend themselves from
+            hostile mobs during the night. Through various Game Modes chosen at
+            the start of each new game, players will experience a different
+            adventure. If you just want to focus on building amazing things, you
+            should choose Creative Mode. If you want a real adventure, boom,
+            Adventure Mode is for you. If you want "the real deal" where you're
+            struggling for survival, Survival Mode is the perfect fit. These
+            various modes make the game even more replayable.
           </p>
-          </section>
+        </section>
 
-          <div id="1-beginnings" class="section_anchor"></div>
-          <section>
-          <p class="section_title">
-              1. First blocks
-          </p>
+        <div id="1-beginnings" class="section_anchor"></div>
+        <section>
+          <p class="section_title">1. First blocks</p>
           <p>
-              Alright, now you know how the game is played out. It's time to learn how it all started. Minecraft is the brainchild of the Swedish programmer Markus 'Notch' Persson who previously worked at the video game developers King and later jAlbum. Before laying all of his focus on Minecraft, Notch developed a few prototypes during his off-hours, inspired by popular games at the time. Among the prototypes were RubyDung, a base-building game, and Infiniminer, a block-based mining game. I think we all see how the ideas behind Minecraft were being formed.
-          The first edition of Minecraft, called Java Edition, was made by Notch during a weekend in early May 2009. The game was initially released to the public on May 17 on the TIGSource forum, a forum for independent game developers. After feedback from his peers, Notch updated the game to what nowadays is called the Classic version. A few more updates were released during the next couple of months, the Indev and Infdevs versions, before the first major update, Alpha, was released on June 30, 2010. It was around this time that Minecraft was beginning to pick up speed.
-          
-          Notch quit his day job to focus solely on Minecraft. With the money earned from the game, he founded the now legendary video game company Mojang, together with his previous colleagues Carl Manneh and Jakob Porser. At this time, Minecraft was constantly updated and refined. New items, blocks, mobs, resources, game mechanics and the much loved Survival Mode were added. On December 30, Minecraft entered the Beta phase. In preparation for the full release, Mojang hired new employees as the game&mdash;and the amount of people who played it&mdash;grew at a rapid pace.
+            Alright, now you know how the game is played out. It's time to learn
+            how it all started. Minecraft is the brainchild of the Swedish
+            programmer Markus 'Notch' Persson who previously worked at the video
+            game developers King and later jAlbum. Before laying all of his
+            focus on Minecraft, Notch developed a few prototypes during his
+            off-hours, inspired by popular games at the time. Among the
+            prototypes were RubyDung, a base-building game, and Infiniminer, a
+            block-based mining game. I think we all see how the ideas behind
+            Minecraft were being formed. The first edition of Minecraft, called
+            Java Edition, was made by Notch during a weekend in early May 2009.
+            The game was initially released to the public on May 17 on the
+            TIGSource forum, a forum for independent game developers. After
+            feedback from his peers, Notch updated the game to what nowadays is
+            called the Classic version. A few more updates were released during
+            the next couple of months, the Indev and Infdevs versions, before
+            the first major update, Alpha, was released on June 30, 2010. It was
+            around this time that Minecraft was beginning to pick up speed.
+            Notch quit his day job to focus solely on Minecraft. With the money
+            earned from the game, he founded the now legendary video game
+            company Mojang, together with his previous colleagues Carl Manneh
+            and Jakob Porser. At this time, Minecraft was constantly updated and
+            refined. New items, blocks, mobs, resources, game mechanics and the
+            much loved Survival Mode were added. On December 30, Minecraft
+            entered the Beta phase. In preparation for the full release, Mojang
+            hired new employees as the game&mdash;and the amount of people who
+            played it&mdash;grew at a rapid pace.
           </p>
-          </section>
+        </section>
 
-          <div id="2-world" class="section_anchor"></div>
-          <section>
-          <p class="section_title">
-              2. The vision sweeps our overworld
-          </p>
+        <div id="2-world" class="section_anchor"></div>
+        <section>
+          <p class="section_title">2. The vision sweeps our overworld</p>
           <p>
-              The full version of Minecraft was released on November 18, 2011 and it was an immediate success. From this moment on, Minecraft was really only heading one way. And that way was up. To focus on the direction of the game and taking a more overall lead, Notch stepped down as the Lead Designer and hired Jens 'Jeb' Bergensten, who took full creative control of the game.
-              As the player base grew, so did Mojang. Tying up deals with more partners and developers was a must to support and push the limit of the ever increasing Minecraft. Over the next couple of years, several new editions and updates came out, including the Adventure Update, Pretty Scary Update and The Update that Changed the World. Slicker design, more types of mobs, biomes, objectives, items and game mechanics were added. One of the biggest allures of Minecraft was that it was constantly changing and updated&mdash;with more things to do and experience. Nothing has changed to this day.
-          
-              After all the success that imprinted Minecraft in the hearts of so many gamers, Mojang and the ownership of Minecraft's intellectual property was bought by Microsoft in 2017 for $2.5b USD. It was suggested by Notch himself on Twitter, looking for a corporation to buy his shares.
-              Minecraft continued to develop and add more of literally everything. Boss fights, a much larger underground element, additional dimensions and areas. The game was introduced to various new consoles and platforms during the years. Xbox, Playstation, Nintendo, the Pocket Edition for mobile. Even virtual reality got a piece of the Minecraft cake. Basically, if you own an electronic media machine of any kind, you can play the game.
+            The full version of Minecraft was released on November 18, 2011 and
+            it was an immediate success. From this moment on, Minecraft was
+            really only heading one way. And that way was up. To focus on the
+            direction of the game and taking a more overall lead, Notch stepped
+            down as the Lead Designer and hired Jens 'Jeb' Bergensten, who took
+            full creative control of the game. As the player base grew, so did
+            Mojang. Tying up deals with more partners and developers was a must
+            to support and push the limit of the ever increasing Minecraft. Over
+            the next couple of years, several new editions and updates came out,
+            including the Adventure Update, Pretty Scary Update and The Update
+            that Changed the World. Slicker design, more types of mobs, biomes,
+            objectives, items and game mechanics were added. One of the biggest
+            allures of Minecraft was that it was constantly changing and
+            updated&mdash;with more things to do and experience. Nothing has
+            changed to this day. After all the success that imprinted Minecraft
+            in the hearts of so many gamers, Mojang and the ownership of
+            Minecraft's intellectual property was bought by Microsoft in 2017
+            for $2.5b USD. It was suggested by Notch himself on Twitter, looking
+            for a corporation to buy his shares. Minecraft continued to develop
+            and add more of literally everything. Boss fights, a much larger
+            underground element, additional dimensions and areas. The game was
+            introduced to various new consoles and platforms during the years.
+            Xbox, Playstation, Nintendo, the Pocket Edition for mobile. Even
+            virtual reality got a piece of the Minecraft cake. Basically, if you
+            own an electronic media machine of any kind, you can play the game.
           </p>
-          </section>
+        </section>
 
-          <div id="3-beyond" class="section_anchor"></div>
-          <section>
-          <p class="section_title">
-              3. Game modes and spinoffs
-          </p>
+        <div id="3-beyond" class="section_anchor"></div>
+        <section>
+          <p class="section_title">3. Game modes and spinoffs</p>
           <p>
-              Due to the popularity of Minecraft, several game modes and spinoffs were, and still are, being made – all to keep the re-playability and freshness. Gamers play Minecraft for a variety of reasons, all with different goals and aims. Some like to focus on building amazing things in Creative Mode, such as recreating the Eiffel Tower or the Taj Mahal, both of which are among some of the more ambitious creations. Some like to survive on the highest difficulty as long as possible in Survival Mode or Hardcore Mode. Some want to discover all the secrets and Easter eggs, and some want a more story-based adventure in Adventure Mode. There're tonnes of things to do!
-          
-              Minecraft is also highly customizable. The modding community has made a wide variety of new maps, mobs, items – everything you can think of! Another aspect of Minecraft is the Multiplayer Mode where several players can meet and play in a single world. Surviving by fighting off mobs and building stuff together sounds pretty fun, right?
-          
-              Many spinoffs have also been inspired by the versatile game. The most famous include Minecraft: Story Mode, an episode and story-driven standalone game developed by Telltale Games and Mojang. Minecraft Dungeons, a dungeon crawler where up to four people can hack and slash through various caves, exploring and finding treasures. And Minecraft Earth, where augmented reality is implemented into the world. Mojang and Microsoft sure know how to freshen things up.
+            Due to the popularity of Minecraft, several game modes and spinoffs
+            were, and still are, being made – all to keep the re-playability and
+            freshness. Gamers play Minecraft for a variety of reasons, all with
+            different goals and aims. Some like to focus on building amazing
+            things in Creative Mode, such as recreating the Eiffel Tower or the
+            Taj Mahal, both of which are among some of the more ambitious
+            creations. Some like to survive on the highest difficulty as long as
+            possible in Survival Mode or Hardcore Mode. Some want to discover
+            all the secrets and Easter eggs, and some want a more story-based
+            adventure in Adventure Mode. There're tonnes of things to do!
+            Minecraft is also highly customizable. The modding community has
+            made a wide variety of new maps, mobs, items – everything you can
+            think of! Another aspect of Minecraft is the Multiplayer Mode where
+            several players can meet and play in a single world. Surviving by
+            fighting off mobs and building stuff together sounds pretty fun,
+            right? Many spinoffs have also been inspired by the versatile game.
+            The most famous include Minecraft: Story Mode, an episode and
+            story-driven standalone game developed by Telltale Games and Mojang.
+            Minecraft Dungeons, a dungeon crawler where up to four people can
+            hack and slash through various caves, exploring and finding
+            treasures. And Minecraft Earth, where augmented reality is
+            implemented into the world. Mojang and Microsoft sure know how to
+            freshen things up.
           </p>
-          </section>
-          
-          <div id="4-running" class="section_anchor"></div>
-          <section>
-          <p class="section_title">
-              4. The minecart that keeps on running
-          </p>
-          <p>
-              Nobody could have predicted the massive cultural impact that Minecraft has had. Few games can boast the incredible rise, and more impressively, the constant relevance it has maintained since the beginning. The main game and its various spinoffs are played more than ever, and updates keep them fresh in an ever-changing world. Minecraft has won multiple awards and has, more than once, been called, "One of the most important games of the decade" by various acclaimed reviewers.
-          
-              Critics have praised the original "blocky" graphics, the freedom to play precisely how the player chooses to, the enormous open world, the constant updates, mods and changes made. Not to mention the complex crafting system, the ability to engage people of all ages, the transformations onto mobile, console and virtual reality, and the perfect balance between an adventure game and sandbox. It's no wonder that Minecraft is reported to have sold over 200m copies with over 125m monthly active players. Ridiculous numbers right there.
-          
-              As the early funding was player-based, Minecraft was one of the first indie games to truly use YouTube and other similar media platforms to market itself successfully. Many of today's biggest gaming influencers used Minecraft to exert themselves on their respective channels, to gather and sustain viewers. The story of Minecraft is a great example of synergy in the world of gaming.
-              It's safe to say that, nowadays, Minecraft is more than just a game. Its impact on our society and the popularity it holds, has seen it transformed into movies, documentaries, novels, physical merchandise and music. It has applications in education, planning of infrastructure and habitat studies. Almost wherever we look, Minecraft's imprint is visible. So, the question is, what does the future hold for the phenomenon that is Minecraft?
-          </p>
-          </section>
+        </section>
 
-          <div id="outroduction" class="section_anchor"></div>
-          <section>
+        <div id="4-running" class="section_anchor"></div>
+        <section>
+          <p class="section_title">4. The minecart that keeps on running</p>
           <p>
-              While Minecraft storms Hollywood with its highly-successful and box-office smashing movie, A Minecraft Movie, and even talk of a sequel is on the cards, the game itself continues to get brand-new updates. The Spring to Life update, as the name suggests, brought a sprinkle of life to the Overworld, including warm and cold variants of classic mobs, new ambient features like the glittering firefly bush, falling leaves and whispers of sand.
-              The visuals are also getting an upgrade, with a new set of enhancements on the way, called Vibrant Visuals. Pixelated shadows, improved water effects, sunlight shining through trees and reflecting off pumpkins, for example, all exist through screen-space reflections and image-based lighting to make things look as realistic as possible in a blocky, Minecraft way.
-              As players continue to make, create and share their worlds, Minecraft shows no signs of slowing down – and with 15 years already spent at the crafting table, there's no doubt that there could be another 15 in the tank for the blocky title.
-
+            Nobody could have predicted the massive cultural impact that
+            Minecraft has had. Few games can boast the incredible rise, and more
+            impressively, the constant relevance it has maintained since the
+            beginning. The main game and its various spinoffs are played more
+            than ever, and updates keep them fresh in an ever-changing world.
+            Minecraft has won multiple awards and has, more than once, been
+            called, "One of the most important games of the decade" by various
+            acclaimed reviewers. Critics have praised the original "blocky"
+            graphics, the freedom to play precisely how the player chooses to,
+            the enormous open world, the constant updates, mods and changes
+            made. Not to mention the complex crafting system, the ability to
+            engage people of all ages, the transformations onto mobile, console
+            and virtual reality, and the perfect balance between an adventure
+            game and sandbox. It's no wonder that Minecraft is reported to have
+            sold over 200m copies with over 125m monthly active players.
+            Ridiculous numbers right there. As the early funding was
+            player-based, Minecraft was one of the first indie games to truly
+            use YouTube and other similar media platforms to market itself
+            successfully. Many of today's biggest gaming influencers used
+            Minecraft to exert themselves on their respective channels, to
+            gather and sustain viewers. The story of Minecraft is a great
+            example of synergy in the world of gaming. It's safe to say that,
+            nowadays, Minecraft is more than just a game. Its impact on our
+            society and the popularity it holds, has seen it transformed into
+            movies, documentaries, novels, physical merchandise and music. It
+            has applications in education, planning of infrastructure and
+            habitat studies. Almost wherever we look, Minecraft's imprint is
+            visible. So, the question is, what does the future hold for the
+            phenomenon that is Minecraft?
           </p>
-          </section>
-        </article>
+        </section>
+
+        <div id="outroduction" class="section_anchor"></div>
+        <section>
+          <p>
+            While Minecraft storms Hollywood with its highly-successful and
+            box-office smashing movie, A Minecraft Movie, and even talk of a
+            sequel is on the cards, the game itself continues to get brand-new
+            updates. The Spring to Life update, as the name suggests, brought a
+            sprinkle of life to the Overworld, including warm and cold variants
+            of classic mobs, new ambient features like the glittering firefly
+            bush, falling leaves and whispers of sand. The visuals are also
+            getting an upgrade, with a new set of enhancements on the way,
+            called Vibrant Visuals. Pixelated shadows, improved water effects,
+            sunlight shining through trees and reflecting off pumpkins, for
+            example, all exist through screen-space reflections and image-based
+            lighting to make things look as realistic as possible in a blocky,
+            Minecraft way. As players continue to make, create and share their
+            worlds, Minecraft shows no signs of slowing down – and with 15 years
+            already spent at the crafting table, there's no doubt that there
+            could be another 15 in the tank for the blocky title.
+          </p>
+        </section>
+      </article>
     </main>
     <footer>
-        <small>&copy; Christian Lanier - all rights reserved.</small>
+      <small>&copy; Christian Lanier - all rights reserved.</small>
     </footer>
   </body>
 </html>

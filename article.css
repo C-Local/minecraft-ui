@@ -8,7 +8,8 @@ main {
 }
 
 .return_button {
-  width: 165px;
+  width: fit-content;
+  margin-left: calc(5px + 2vh);
   padding: 1vh 1vw;
   padding: 1dvh 1dvw;
   text-decoration: none;
@@ -35,8 +36,8 @@ main {
 
 #heading,
 .article_description {
-  padding: 2vh 2vw;
-  padding: 2dvh 2dvw;
+  padding: calc(5px + 2vh) calc(5px + 2vw);
+  padding: calc(5px + 2dvh) calc(5px + 2dvw);
   background-color: #807f81;
   justify-self: center;
 }
@@ -47,6 +48,7 @@ main {
 }
 
 .article_description {
+  text-align: center;
   margin: 0 0 1vh 0;
   margin: 0 0 1dvh 0;
 }
@@ -62,14 +64,14 @@ section {
   padding: 2vh 2vw;
   padding: 2dvh 2dvw;
   background-image: url(./assets/spruce_blocks_background_1672x941_px.png);
-  object-fit: cover;
+  background-size: cover;
 
   & .section_content {
     height: 100%;
-    padding: 3vh 2vw;
-    padding: 3dvh 2dvw;
+    padding: calc(5px + 3vh) calc(7px + 2vh);
+    padding: calc(5px + 3dvh) calc(7px + 2dvh);
     background-image: url(./assets/wool_blocks_background_1672x941_px.png);
-    object-fit: cover;
+    background-size: cover;
     text-shadow:
       2px 2px 0 #e9e8e8,
       -2px -2px 0 #e9e8e8,
