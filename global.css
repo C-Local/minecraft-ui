@@ -29,6 +29,7 @@ header {
   align-items: center;
   height: 20vh;
   height: 20dvh;
+  min-height: 40px;
   max-width: 100%;
   border-bottom: 1px solid black;
   background-image: url(./assets/dirt_and_grass_blocks_background_1280x720_px.png);
@@ -44,12 +45,10 @@ header {
 }
 
 .logo {
-  max-height: 20vh;
-  max-height: 20dvh;
-  max-width: 24vw;
-  max-width: 24dvw;
-  margin: 0 2vw;
-  margin: 0 2dvw;
+  height: 44px;
+  width: auto;
+  margin: 0 3vw;
+  margin: 0 3dvw;
 }
 
 .main_nav__list {
@@ -82,7 +81,9 @@ header {
 
 .mode_button {
   height: 40px;
+  min-height: 20px;
   width: 40px;
+  min-width: 20px;
   border: 1px solid black;
 
   & img {
@@ -123,26 +124,73 @@ footer {
   align-items: center;
 }
 
-@media screen and (max-height: 300px) {
+@media screen and (max-height: 460px) and (min-width: 620px) {
+  .logo {
+    height: 9.56vh;
+    height: 9.56dvh;
+  }
+
   .main_nav__list_item {
     & a {
-      font-size: 18px;
-      padding: 11px;
+      font-size: 5.65vh;
+      font-size: 5.65dvh;
+      padding: 3vh;
+      padding: 3dvh;
     }
   }
 
   .mode_button {
-    height: 34px;
-    width: 34px;
+    height: 8.69vh;
+    height: 8.69dvh;
+    width: 8.69vh;
+    width: 8.69dvh;
   }
 }
 
-@media screen and (max-width: 800px) {
-  header {
-    justify-content: space-around;
+@media screen and (min-height: 460px) and (max-width: 620px) {
+  .logo {
+    height: 7vw;
+    height: 7dvw;
+    margin: 0 1vw;
+    margin: 0 1dvw;
   }
 
+  .main_nav__list_item {
+    & a {
+      font-size: 4.1vw;
+      font-size: 4.1dvw;
+      padding: 2.2vw;
+      padding: 2.2dvw;
+    }
+  }
+
+  .mode_button {
+    height: 6.4vw;
+    height: 6.4dvw;
+    width: 6.4vw;
+    width: 6.4dvw;
+  }
+}
+
+@media screen and (max-height: 460px) and (max-width: 620px) {
   .logo {
-    margin: 0;
+    height: calc(6px + 6vh);
+    height: calc(6px + 6dvh);
+  }
+
+  .main_nav__list_item {
+    & a {
+      font-size: calc(1.2vw + 2.8vh);
+      font-size: calc(1.2dvw + 2.8dvh);
+      padding: calc(0.8vw + 1.9vh);
+      padding: calc(0.8dvw + 1.9dvh);
+    }
+  }
+
+  .mode_button {
+    height: 8vh;
+    height: 8dvh;
+    width: 8vh;
+    width: 8dvh;
   }
 }
