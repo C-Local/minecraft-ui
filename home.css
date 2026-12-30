@@ -12,13 +12,6 @@
   align-items: center;
 }
 
-#heading {
-  padding: 2vh 2vw;
-  padding: 2dvh 2dvw;
-  background-color: #ffec4f;
-  border: 5px solid #f5cb27;
-}
-
 .articles_list {
   margin: 5vh;
   margin: 5dvh;
@@ -43,8 +36,6 @@
   align-items: center;
   gap: 2vh;
   gap: 2dvh;
-  border: 5px solid #41e1e0;
-  background-color: #97ffed;
 
   & h2 {
     font-size: 22px;
@@ -57,15 +48,48 @@
     padding: 1vh 0 2vh;
     padding: 1dvh 0 2dvh;
     text-decoration: none;
-    color: black;
   }
+}
 
-  & a:hover {
-    color: #35b7b7;
+.article_preview--light_mode {
+  border: 5px solid #41e1e0;
+  background-color: #97ffed;
+
+  & a {
+    color: #2131aa;
+    color: oklch(39.418% 0.19087 268.859);
+
+    &:hover {
+      color: #4e6feb;
+      color: oklch(58.418% 0.19087 268.859);
+    }
+
+    &:active {
+      color: #8ab2ff;
+      color: oklch(79.418% 0.19087 268.859);
+    }
   }
+}
 
-  & a:active {
-    color: #41e1e0;
+.article_preview--dark_mode {
+  border: 5px solid #302828;
+  background-color: #3e3a3e;
+  color: #f5e445;
+
+  & a {
+    color: #f5e445;
+    color: oklch(90.609% 0.16992 103.081);
+
+    &:hover {
+      color: #fff156;
+      color: oklch(94.609% 0.16992 103.081);
+      text-decoration: underline;
+    }
+
+    &:active {
+      color: #ffff65;
+      color: oklch(99.609% 0.16992 103.081);
+    }
   }
 }
 

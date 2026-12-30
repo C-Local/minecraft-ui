@@ -15,8 +15,17 @@
 body {
   min-height: 100vh;
   min-height: 100dvh;
-  background-image: url(./assets/stone_blocks_background_1448x1086_px.png);
   background-size: cover;
+}
+
+.body--light_mode {
+  background-color: rgb(142, 142, 154);
+  background-image: url(./assets/stone_blocks_background_1448x1086_px.webp);
+}
+
+.body--dark_mode {
+  background-color: rgb(88, 33, 33);
+  background-image: url(./assets/netherrack_blocks_background_1536x1024_px__blurred.webp);
 }
 
 header {
@@ -32,9 +41,19 @@ header {
   min-height: 40px;
   max-width: 100%;
   border-bottom: 1px solid black;
-  background-image: url(./assets/dirt_and_grass_blocks_background_1280x720_px.png);
   background-size: cover;
   z-index: 10000;
+  box-shadow: 0 4px 6px -4px rgba(0, 0, 0, 0.35);
+}
+
+.header--light_mode {
+  background-color: rgb(35, 207, 35);
+  background-image: url(./assets/dirt_and_grass_blocks_background_1280x720_px.webp);
+}
+
+.header--dark_mode {
+  background-color: rgb(37, 15, 15);
+  background-image: url(./assets/nether_brick_blocks_background_1536x1024_px.webp);
 }
 
 .main_nav {
@@ -58,24 +77,49 @@ header {
   gap: 10%;
 }
 
-.main_nav__list_item {
-  & a {
-    text-decoration: none;
-    font-size: 26px;
-    font-weight: bold;
-    color: oklch(50.712% 0.23734 28.889);
-    text-shadow: 1px 1px 0 oklch(40.658% 0.08626 25.707);
-    padding: 14px;
-    background-image: url(./assets/stone_blocks_background_800x600_px.png);
-    background-size: cover;
+.main_nav__list_item a {
+  text-decoration: none;
+  font-size: 26px;
+  font-weight: bold;
+  padding: 14px;
+  background-size: cover;
+}
 
-    &:hover {
-      color: oklch(58.712% 0.23734 28.889);
-    }
+.list_item--light_mode {
+  background-color: #868788;
+}
 
-    &:active {
-      color: oklch(68.712% 0.23734 28.889);
-    }
+.list_item--light_mode,
+.return_button--light_mode {
+  color: #ca0000;
+  color: oklch(50.712% 0.23734 28.889);
+  text-shadow: 1px 1px 0 #713530;
+  text-shadow: 1px 1px 0 oklch(40.658% 0.08626 25.707);
+  &:hover {
+    color: #e80b0b;
+    color: oklch(58.712% 0.23734 28.889);
+  }
+
+  &:active {
+    color: #ff4537;
+    color: oklch(68.712% 0.23734 28.889);
+  }
+}
+
+.list_item--dark_mode,
+.return_button--dark_mode {
+  color: #e1be11;
+  color: oklch(80.809% 0.16348 95.335);
+  text-shadow: 1px 1px 0 #a05e00;
+  text-shadow: 1px 1px 0 oklch(54.163% 0.15243 76.411);
+  &:hover {
+    color: #ffdc46;
+    color: oklch(89.809% 0.16348 95.335);
+  }
+
+  &:active {
+    color: #fffd6d;
+    color: oklch(99.809% 0.16348 95.335);
   }
 }
 
@@ -99,10 +143,6 @@ header {
       opacity: 0.75;
     }
   }
-
-  &:active {
-    transform: scale(1.1);
-  }
 }
 
 .mode_button--selection {
@@ -112,16 +152,102 @@ header {
   background-color: rgb(247, 247, 247);
 }
 
+.hidden {
+  display: none;
+}
+
+#dark_button {
+  transform: translatex(calc(-40px + -10%));
+}
+
+#heading {
+  font-size: 54px;
+  padding: 0vh 2vw;
+  padding: 0dvh 2dvw;
+  margin: 4vh 0;
+  margin: 4dvh 0;
+  font-weight: 800;
+}
+
+.heading--light_mode {
+  background: linear-gradient(60deg, #3c65c5, #3060d2);
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-stroke: 1px #16306b;
+  box-shadow: -1px 1px 0 #132a62;
+}
+
+.heading--dark_mode {
+  color: #ffe206;
+  color: oklch(90.877% 0.18811 99.83);
+  -webkit-text-stroke: 1px #ffb648;
+  -webkit-text-stroke: 1px oklch(82.639% 0.14806 73.793);
+  box-shadow: -1px 1px 0 #ffa41b;
+  box-shadow: -1px 1px 0 oklch(79.146% 0.16714 68.922);
+}
+
+section {
+  padding: 2vh 2vw;
+  padding: 2dvh 2dvw;
+  background-size: cover;
+
+  & p,
+  .section_content {
+    font-size: 17px;
+    padding: calc(6px + 2vh) calc(6px + 2vw);
+    padding: calc(6px + 2dvh) calc(6px + 2dvh);
+    line-height: 2em;
+    background-size: cover;
+  }
+
+  & .section_content h2 {
+    font-size: 34px;
+    -webkit-text-stroke: transparent;
+  }
+}
+
+.section--light_mode {
+  background-image: url(./assets/spruce_blocks_background_1672x941_px.webp);
+
+  & .section_content {
+    background-image: url(./assets/wool_blocks_background_1672x941_px__blurred.webp);
+    color: black;
+    -webkit-text-stroke: 0.3px #edebed;
+  }
+}
+
+.section--dark_mode {
+  background-image: url(./assets/nether_brick_blocks_background_1536x1024_px.webp);
+
+  & .section_content {
+    background-image: url(./assets/soul_sand_blocks_background_1536x1024_px__dark_style_blurred.webp);
+    color: white;
+    -webkit-text-stroke: 0.3px black;
+  }
+}
+
 footer {
+  font-weight: bold;
   width: fit-content;
   margin: 5vh auto;
   margin: 5dvh auto;
   padding: calc(5px + 2vh) calc(5px + 2vw);
   padding: calc(5px + 2dvh) calc(5px + 2dvw);
-  background-color: #807f81;
   display: flex;
   justify-content: center;
   align-items: center;
+  font-weight: bold;
+}
+
+.footer--light_mode {
+  color: black;
+  box-shadow: 0 1px 0 rgb(16, 18, 49);
+}
+
+.footer--dark_mode {
+  color: #ffe206;
+  color: oklch(90.877% 0.18811 99.83);
+  box-shadow: 0 1px 0 #ffa41b;
 }
 
 @media screen and (max-height: 460px) and (min-width: 620px) {

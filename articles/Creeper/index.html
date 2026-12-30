@@ -6,6 +6,26 @@
     <title>Minecraft UI - Home - Creeper</title>
     <link rel="stylesheet" href="./creeper.css" />
     <link rel="icon" href="../../assets/creeper_icon_80x80_px.webp" />
+    <link
+      rel="preload"
+      as="image"
+      href="../../assets/stone_blocks_background_1448x1086_px.webp"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="../../assets/dirt_and_grass_blocks_background_1280x720_px.webp"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="../../assets/nether_brick_blocks_background_1536x1024_px.webp"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="../../assets/netherrack_blocks_background_1536x1024_px__blurred.webp"
+    />
   </head>
   <body>
     <img src="./assets/stone_blocks_background_1448x1086_px.png" hidden />
@@ -14,6 +34,7 @@
       hidden
     />
     <header>
+      <script src="../../lib/ContrastMode.js" defer></script>
       <img
         src="/assets/Minecraft_logo.svg"
         fetchpriority="high"
@@ -31,7 +52,7 @@
             <a href="/about.html">About</a>
           </li>
           <li aria-hidden="true" class="main_nav__list_item">
-            <button class="mode_button">
+            <button class="mode_button" id="light_button">
               <div class="mode_button--selection"></div>
               <img
                 src="/assets/creeper_icon_80x80_px.webp"
@@ -41,8 +62,8 @@
               />
             </button>
           </li>
-          <li hidden class="main_nav__list_item">
-            <button class="mode_button">
+          <li aria-hidden="true" class="main_nav__list_item">
+            <button class="mode_button" id="dark_button">
               <div class="mode_button--selection"></div>
               <img
                 src="/assets/enderman_icon_236x236_px.webp"
@@ -226,7 +247,10 @@
       </article>
     </main>
     <footer>
-      <small>&copy; Christian Lanier - all rights reserved.</small>
+      <small
+        >&copy; <span id="current_year_insert"></span> Christian Lanier - all
+        rights reserved.</small
+      >
     </footer>
   </body>
 </html>

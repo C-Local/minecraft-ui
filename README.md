@@ -1,6 +1,6 @@
 # Minecraft UI
 
-An implementation of accessible HTML and responsive CSS.
+An implementation of accessible HTML, responsive CSS, and functional JS.
 
 ---
 
@@ -20,7 +20,7 @@ An implementation of accessible HTML and responsive CSS.
 
 ## Vision
 
-Minecraft is an interesting aesthetic to use for a practice website. I made this to test and grow my abilities in HTML and CSS, focusing on functionality and presentability through all sizes reasonably expected on device screens (phones, tablets, laptops, desktops, TVs, etc.), along with accessibility.
+Minecraft is an interesting aesthetic to use for a practice website. I made this to test and grow my abilities in HTML, CSS, and JS, focusing on functionality and presentability through all sizes reasonably expected on device screens (phones, tablets, laptops, desktops, TVs, etc.), along with accessibility.
 
 ---
 
@@ -120,7 +120,3 @@ Because the imports load first, a page's own rules override shared rules of equa
 2. Copy the header and footer from an existing article page.
 3. Import the shared styles at the top of the new stylesheet.
 4. Add the mob's image to `assets/`.
-
-## Roadmap
-
-- Build the Nether dark mode version of all pages by adding JS

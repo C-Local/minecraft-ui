@@ -6,7 +6,6 @@
     <title>Minecraft UI - Home</title>
     <link rel="stylesheet" href="./home.css" />
     <link rel="icon" href="./assets/creeper_icon_80x80_px.webp" />
-
     <meta property="og:title" content="Minecraft UI" />
     <meta property="og:image" content="{{VERCEL_PREVIEW_IMAGE_URL}}" />
     <meta
@@ -23,13 +22,29 @@
       content="{{VERCEL_PREVIEW_IMAGE_HEIGHT_DIMENSION}}"
     />
     <meta property="og:type" content="website" />
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/stone_blocks_background_1448x1086_px.webp"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/dirt_and_grass_blocks_background_1280x720_px.webp"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/nether_brick_blocks_background_1536x1024_px.webp"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="./assets/netherrack_blocks_background_1536x1024_px__blurred.webp"
+    />
   </head>
   <body>
-    <img src="./assets/stone_blocks_background_1448x1086_px.png" hidden />
-    <img
-      src="./assets/dirt_and_grass_blocks_background_1280x720_px.png"
-      hidden
-    />
+    <script src="./lib/ContrastMode.js" defer></script>
     <header>
       <img
         src="/assets/Minecraft_logo.svg"
@@ -48,7 +63,7 @@
             <a href="/about.html">About</a>
           </li>
           <li aria-hidden="true" class="main_nav__list_item">
-            <button class="mode_button">
+            <button class="mode_button" id="light_button">
               <div class="mode_button--selection"></div>
               <img
                 src="/assets/creeper_icon_80x80_px.webp"
@@ -58,8 +73,8 @@
               />
             </button>
           </li>
-          <li hidden class="main_nav__list_item hidden-button">
-            <button class="mode_button">
+          <li aria-hidden="true" class="main_nav__list_item">
+            <button class="mode_button" id="dark_button">
               <div class="mode_button--selection"></div>
               <img
                 src="/assets/enderman_icon_236x236_px.webp"
@@ -152,7 +167,8 @@
     </main>
     <footer>
       <small class="copyright_statement"
-        >&copy; Christian Lanier - all rights reserved.</small
+        >&copy; <span id="current_year_insert"></span> Christian Lanier - all
+        rights reserved.</small
       >
     </footer>
   </body>

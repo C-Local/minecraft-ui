@@ -14,7 +14,6 @@ aside {
   padding: 1dvh 1dvw;
   margin: 0 2vw 0 2vw;
   margin: 0 2dvw 0 2dvw;
-  background-image: url(./assets/spruce_blocks_background_1672x941_px.png);
   background-size: cover;
 
   & ol {
@@ -25,29 +24,58 @@ aside {
     gap: 12px;
     padding: 2vh 2vw;
     padding: 2dvh 2dvw;
-    background-image: url(./assets/wool_blocks_background_1672x941_px.png);
     background-size: cover;
   }
 
-  & a {
-    color: oklch(77.626% 0.14934 226.625);
-    text-decoration: none;
-    text-shadow:
-      2px 2px 0 #e9e8e8,
-      -2px -2px 0 #e9e8e8,
-      2px -2px 0 #e9e8e8,
-      -2px 2px 0 #e9e8e8;
+  & a span.aside_link__part_one {
+    margin-right: 0.5ch;
+  }
+}
 
-    &:hover {
-      color: oklch(60.626% 0.14934 226.625);
+.aside--light_mode {
+  background-image: url(./assets/spruce_blocks_background_1672x941_px.webp);
+
+  & ol {
+    background-image: url(./assets/wool_blocks_background_1672x941_px__blurred.webp);
+
+    & a {
+      color: #00c8ff;
+      color: oklch(77.626% 0.14934 226.625);
+      text-decoration: none;
+
+      &:hover {
+        color: #0091c6;
+        color: oklch(60.626% 0.14934 226.625);
+      }
+
+      &:active {
+        color: #005486;
+        color: oklch(40.626% 0.14934 226.625);
+      }
     }
+  }
+}
 
-    &:active {
-      color: oklch(40.626% 0.14934 226.625);
-    }
+.aside--dark_mode {
+  background-image: url(./assets/obsidian_blocks_background_1536x1024_px.webp);
 
-    & span.aside_link__part_one {
-      margin-right: 0.5ch;
+  & ol {
+    background-color: black;
+
+    & a {
+      color: #8344ff;
+      color: oklch(57.447% 0.25606 291.583);
+      text-decoration: none;
+
+      &:hover {
+        color: #bd8bff;
+        color: oklch(77.447% 0.25606 291.583);
+      }
+
+      &:active {
+        color: #fdcfff;
+        color: oklch(97.447% 0.25606 291.583);
+      }
     }
   }
 }
@@ -61,34 +89,6 @@ aside {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-}
-
-.heading {
-  padding: 2vh 2vw;
-  padding: 2dvh 2dvw;
-  object-fit: cover;
-  background-color: #807f81;
-  margin: 4vh 0;
-  margin: 4dvh 0;
-}
-
-section {
-  padding: 2vh 2vw;
-  padding: 2dvh 2dvw;
-  background-image: url(./assets/spruce_blocks_background_1672x941_px.png);
-  background-size: cover;
-
-  & p {
-    padding: calc(6px + 2vh) calc(6px + 2vw);
-    padding: calc(6px + 2dvh) calc(6px + 2dvh);
-    background-image: url(./assets/wool_blocks_background_1672x941_px.png);
-    background-size: cover;
-    text-shadow:
-      2px 2px 0 #e9e8e8,
-      -2px -2px 0 #e9e8e8,
-      2px -2px 0 #e9e8e8,
-      -2px 2px 0 #e9e8e8;
-  }
 }
 
 .section_anchor {
