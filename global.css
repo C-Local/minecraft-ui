@@ -208,9 +208,8 @@ section {
   background-image: url(./assets/spruce_blocks_background_1672x941_px.webp);
 
   & .section_content {
-    background-image: url(./assets/wool_blocks_background_1672x941_px__blurred.webp);
+    background-color: #efeded;
     color: black;
-    -webkit-text-stroke: 0.3px #edebed;
   }
 }
 
@@ -218,9 +217,8 @@ section {
   background-image: url(./assets/nether_brick_blocks_background_1536x1024_px.webp);
 
   & .section_content {
-    background-image: url(./assets/soul_sand_blocks_background_1536x1024_px__dark_style_blurred.webp);
+    background-color: black;
     color: white;
-    -webkit-text-stroke: 0.3px black;
   }
 }
 
@@ -235,6 +233,7 @@ footer {
   justify-content: center;
   align-items: center;
   font-weight: bold;
+  background-color: rgba(198, 198, 198, 0.078);
 }
 
 .footer--light_mode {

@@ -36,7 +36,7 @@ aside {
   background-image: url(./assets/spruce_blocks_background_1672x941_px.webp);
 
   & ol {
-    background-image: url(./assets/wool_blocks_background_1672x941_px__blurred.webp);
+    background-color: #efeded;
 
     & a {
       color: #00c8ff;
