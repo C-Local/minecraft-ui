@@ -192,7 +192,8 @@ section {
   .section_content {
     font-size: 17px;
     padding: calc(6px + 2vh) calc(6px + 2vw);
-    padding: calc(6px + 2dvh) calc(6px + 2dvh);
+    padding: calc(6px + 2dvh) calc(6px + 2dvw);
+    margin-left: 20px;
     line-height: 2em;
     background-size: cover;
   }
@@ -200,6 +201,7 @@ section {
   & .section_content h2 {
     font-size: 34px;
     -webkit-text-stroke: transparent;
+    text-align: center;
   }
 }
 
